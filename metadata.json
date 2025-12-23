@@ -1,0 +1,8 @@
+{
+  "name": "JARVIS Advanced Desktop Assistant",
+  "description": "A futuristic, AI-powered desktop interface featuring real-time voice interaction, system monitoring simulations, and advanced search grounding using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
